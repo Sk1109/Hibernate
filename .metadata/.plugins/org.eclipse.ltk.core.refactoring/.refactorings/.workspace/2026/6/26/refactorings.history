@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;jpa_demo&apos;" description="Copy Project &apos;jpa_demo&apos;" destination="/Users/sourabh/eclipse-workspace/Hibernate" element="/jpa_demo" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="OneToOneUNI" stamp="1782199912633"/>
+</session>

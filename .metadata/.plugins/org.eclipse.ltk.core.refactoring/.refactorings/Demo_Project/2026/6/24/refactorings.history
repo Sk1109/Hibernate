@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;org.jsp.demo.UpdateEmployeeByFetchAndUpdate&apos; to &apos;UpdateEmployeeByUsingUpdate&apos;&#x0A;- Original project: &apos;Demo_Project&apos;&#x0A;- Original element: &apos;org.jsp.demo.UpdateEmployeeByFetchAndUpdate&apos;&#x0A;- Renamed element: &apos;org.jsp.demo.UpdateEmployeeByUsingUpdate&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;UpdateEmployeeByFetchAndUpdate&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.jsp.demo{UpdateEmployeeByFetchAndUpdate.java[UpdateEmployeeByFetchAndUpdate" matchStrategy="1" name="UpdateEmployeeByUsingUpdate" qualified="false" references="true" similarDeclarations="false" stamp="1781164499267" textual="false" version="1.0"/>
+</session>
