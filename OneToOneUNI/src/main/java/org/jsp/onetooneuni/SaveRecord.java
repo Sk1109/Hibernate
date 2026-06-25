@@ -22,7 +22,7 @@ public class SaveRecord {
 
 		p.setCard(card);
 
-		em.persist(card);
+		em.persist(card);   //cascade all done
 		em.persist(p);
 		etran.commit();
 

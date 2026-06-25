@@ -8,7 +8,8 @@ public class TestJPA {
 
 	public static void main(String[] args) {
 		EntityManagerFactory emf = Persistence.createEntityManagerFactory("dev");
-		System.out.println(emf);
+		EntityManager em = emf.createEntityManager();
+		System.out.println(em);
 
 	}
 
