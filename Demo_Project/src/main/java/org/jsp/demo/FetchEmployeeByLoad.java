@@ -12,7 +12,8 @@ public class FetchEmployeeByLoad {
 		SessionFactory sef = conf.buildSessionFactory();
 		Session ses = sef.openSession();
 		Employee e1 = ses.load(Employee.class, 2);
-//		Employee e2 = ses.load(Employee.class, 1); // ObjectNotFoundException
+//		Employee e2 = ses.load(Employee.class, 1); 
+//		System.out.println(e2.getName()); // ObjectNotFoundException
 		System.out.println(e1.getId());
 		System.out.println(e1.getName());
 	}

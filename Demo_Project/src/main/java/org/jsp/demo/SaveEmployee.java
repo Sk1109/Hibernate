@@ -14,19 +14,21 @@ public class SaveEmployee {
 		Session ses = sef.openSession();
 		Transaction tran = ses.getTransaction();
 		tran.begin();
-		Employee e = new Employee();
-		e.setName("Soumya");
-		e.setSalary(150000);
-		ses.save(e);
-		
+//		Employee e = new Employee();
+//		e.setName("Soumya]");
+//		e.setSalary(150000);
+//		ses.save(e);					//This is not saved in db as we didnt commit in this. 
+
 		Employee e1 = new Employee();
-		e1.setName("Aman");
-		e1.setSalary(160000);
-		ses.save(e1); 
+		e1.setName("Sourabh");
+		e1.setSalary(200000);
+		ses.save(e1);
+
+		Employee e2 = new Employee();
+		e2.setName("Aman");
+		e2.setSalary(160000);
+		ses.save(e2);
 		tran.commit();
-		
-		
-		
 
 	}
 

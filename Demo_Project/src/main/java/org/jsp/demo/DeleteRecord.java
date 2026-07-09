@@ -15,7 +15,7 @@ public class DeleteRecord {
 		Session ses = sef.openSession();
 		Transaction tran = ses.getTransaction();
 		tran.begin();
-		Employee e1 = ses.get(Employee.class, 2);
+		Employee e1 = ses.get(Employee.class, 9);
 			if(e1!=null) {
 				ses.delete(e1);
 				tran.commit();
