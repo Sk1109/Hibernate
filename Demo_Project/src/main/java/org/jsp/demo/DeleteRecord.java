@@ -21,7 +21,7 @@ public class DeleteRecord {
 				tran.commit();
 			}
 			else {
-				System.err.println("R");
+				System.err.println("Record not found to delete");
 			
 		}
 
