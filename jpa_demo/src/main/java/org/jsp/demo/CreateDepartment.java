@@ -12,13 +12,19 @@ public class CreateDepartment {
 		EntityTransaction etran = em.getTransaction();
 		etran.begin();
 		Dept d = new Dept();
-		d.setDname("R&D");
-		d.setLoc("ChurchStreet");
+		d.setDname("Pantry");
+		d.setLoc("Koramangla");
 		em.persist(d);
 		etran.commit();
 
 		//Multiple Records
 		etran.begin();
+		
+		Dept d1 = new Dept();
+		d1.setDname("R&D");
+		d1.setLoc("ChurchStreet");
+		em.persist(d1);
+		etran.commit();
 
 		Dept d2 = new Dept();
 		d2.setDname("HR");
